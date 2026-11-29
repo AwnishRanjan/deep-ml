@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:48:48.060Z",
+  "generated_at": "2026-11-29T13:59:07.358Z",
   "items": {
     "problem:214": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-11-29T13:48:47.389Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:176": {
+      "kind": "problem",
+      "id": "176",
+      "title": "Chi-square Probability Distribution",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/176",
+      "path": "problems/0176-chi-square-probability-distribution",
+      "first_solved_at": "2026-11-29T13:59:06.533Z",
+      "last_pushed_at": "2026-11-29T13:59:06.533Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
