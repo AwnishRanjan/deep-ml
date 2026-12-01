@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:25:51.208Z",
+  "generated_at": "2026-12-01T04:46:50.559Z",
   "items": {
     "problem:214": {
       "kind": "problem",
@@ -156,6 +156,19 @@
       "last_pushed_at": "2026-11-29T14:25:50.595Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:244": {
+      "kind": "problem",
+      "id": "244",
+      "title": "Compute Total Probability using Law of Total Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/244",
+      "path": "problems/0244-compute-total-probability-using-law-of-total-probability",
+      "first_solved_at": "2026-12-01T04:46:48.626Z",
+      "last_pushed_at": "2026-12-01T04:46:48.626Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
